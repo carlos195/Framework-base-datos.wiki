@@ -34,7 +34,7 @@ La función beginTransaction inicia una transacción:
 
 La función endTransaction finaliza la transacción actual con un COMMIT:
 
-**function endTransaction() **
+**function endTransaction()**
 
 La función cancelTransaction cancela la transacción actual con un ROLLBACK:
 
