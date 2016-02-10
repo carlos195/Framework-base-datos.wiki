@@ -10,7 +10,7 @@ La función execute se encarga de ejecutar una sentencia preparada, por ejemplo 
 
 La función bind se encarga de vincular un valor a un parámetro especifico:
 
-**function bind()**
+**function bind($param,$value,$type)**
 
 La función resultSet devuelve un array conteniendo todas las filas de resultados:
 
